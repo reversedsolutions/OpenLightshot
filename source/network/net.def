@@ -1,0 +1,5 @@
+LIBRARY "net"
+EXPORTS
+    PostExp @1
+    SetCustomProxyExp @2
+    UrlReadToString @3

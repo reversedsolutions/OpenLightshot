@@ -1,0 +1,7 @@
+LIBRARY "Lightshot"
+EXPORTS
+    DeinitLightshot @1
+    InitLightshot @2
+    MakeScreenshot @3
+    MakeScreenshotByCommand @4
+    SetTranslations @5

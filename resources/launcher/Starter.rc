@@ -1,0 +1,158 @@
+#include <winresrc.h>
+#ifndef IDC_STATIC
+#define IDC_STATIC -1
+#endif
+#include "resource.h"
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+
+100 DIALOG 0, 0, 187, 102
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,81,50,14
+    CTEXT           "Starter Application v1.0\n\n(c) Copyright 2009",IDC_STATIC,25,57,78,32
+    ICON            128,IDC_STATIC,55,26,18,20
+    GROUPBOX        "",IDC_STATIC,7,7,115,88
+END
+
+129 DIALOG 0, 0, 187, 98
+STYLE DS_SETFONT | WS_MINIMIZEBOX | WS_CAPTION | WS_SYSMENU
+CAPTION "Starter"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,130,24,50,14
+    PUSHBUTTON      "&About...",57664,130,77,50,14
+END
+
+STRINGTABLE
+BEGIN
+    128                     "Starter"
+END
+
+STRINGTABLE
+BEGIN
+    57345                   "Ready"
+END
+
+STRINGTABLE
+BEGIN
+    57600                   "Create a new document\nNew"
+    57601                   "Open an existing document\nOpen"
+    57602                   "Close the active document\nClose"
+    57603                   "Save the active document\nSave"
+    57604                   "Save the active document with a new name\nSave As"
+    57605                   "Change the printing options\nPage Setup"
+    57606                   "Change the printer and printing options\nPrint Setup"
+    57607                   "Print the active document\nPrint"
+    57609                   "Display full pages\nPrint Preview"
+END
+
+STRINGTABLE
+BEGIN
+    57632                   "Erase the selection\nErase"
+    57633                   "Erase everything\nErase All"
+    57634                   "Copy the selection and put it on the Clipboard\nCopy"
+    57635                   "Cut the selection and put it on the Clipboard\nCut"
+    57636                   "Find the specified text\nFind"
+    57637                   "Insert Clipboard contents\nPaste"
+    57640                   "Repeat the last action\nRepeat"
+    57641                   "Replace specific text with different text\nReplace"
+    57642                   "Select the entire document\nSelect All"
+    57643                   "Undo the last action\nUndo"
+    57644                   "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE
+BEGIN
+    57648                   "Open another window for the active document\nNew Window"
+    57649                   "Arrange icons at the bottom of the window\nArrange Icons"
+    57650                   "Arrange windows so they overlap\nCascade Windows"
+    57651                   "Arrange windows as non-overlapping tiles\nTile Windows"
+    57652                   "Arrange windows as non-overlapping tiles\nTile Windows"
+    57653                   "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE
+BEGIN
+    57664                   "Display program information, version number and copyright\nAbout"
+    57665                   "Quit the application; prompts to save documents\nExit"
+END
+
+STRINGTABLE
+BEGIN
+    57680                   "Switch to the next window pane\nNext Pane"
+    57681                   "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE
+BEGIN
+    61184                   "Change the window size"
+    61185                   "Change the window position"
+    61186                   "Reduce the window to an icon"
+    61187                   "Enlarge the window to full size"
+    61188                   "Switch to the next document window"
+    61189                   "Switch to the previous document window"
+    61190                   "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE
+BEGIN
+    61202                   "Restore the window to normal size"
+    61203                   "Activate Task List"
+    61215                   "Activate this window"
+END
+
+STRINGTABLE
+BEGIN
+    61402                   "Open this document"
+END
+
+128 ACCELERATORS
+BEGIN
+    "N",            57600,                  VIRTKEY, CONTROL
+    "O",            57601,                  VIRTKEY, CONTROL
+    "S",            57603,                  VIRTKEY, CONTROL
+    "P",            57607,                  VIRTKEY, CONTROL
+    "Z",            57643,                  VIRTKEY, CONTROL
+    "X",            57635,                  VIRTKEY, CONTROL
+    "C",            57634,                  VIRTKEY, CONTROL
+    "V",            57637,                  VIRTKEY, CONTROL
+    VK_BACK,        57643,                  VIRTKEY, ALT
+    VK_DELETE,      57635,                  VIRTKEY, SHIFT
+    VK_INSERT,      57634,                  VIRTKEY, CONTROL
+    VK_INSERT,      57637,                  VIRTKEY, SHIFT
+    VK_F6,          57680,                  VIRTKEY
+    VK_F6,          57681,                  VIRTKEY, SHIFT
+END
+
+129 ICON "Starter.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,1
+PRODUCTVERSION 1,0,0,1
+FILEOS 0x4L
+FILETYPE 0x2L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Starter Module"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "Starter"
+            VALUE "LegalCopyright", "Copyright 2009"
+            VALUE "OriginalFilename", "Starter.exe"
+            VALUE "ProductName", "Starter Module"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 0x04B0
+    END
+END
+
+1 RT_MANIFEST "Starter.manifest"

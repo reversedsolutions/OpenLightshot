@@ -1,0 +1,4 @@
+LIBRARY "uploader"
+EXPORTS
+    SetLocaleString @1
+    UploadImage @2

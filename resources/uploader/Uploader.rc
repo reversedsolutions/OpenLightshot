@@ -1,0 +1,46 @@
+#include <winresrc.h>
+#include "resource.h"
+
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+
+IDD_PROGRESS_DIALOG DIALOGEX 0, 0, 315, 184
+STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    EDITTEXT        IDC_URL_EDIT,106,91,185,34,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "Copy",IDC_COPY_BUTTON,126,143,50,14
+    PUSHBUTTON      "Open",IDC_OPEN_BUTTON,24,144,64,20
+    PUSHBUTTON      "Cancel",IDCANCEL,220,147,50,14
+    CONTROL         "",IDC_PROGRESS_BAR,"msctls_progress32",WS_BORDER,101,33,183,36
+END
+
+LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
+
+1 VERSIONINFO
+FILEVERSION 5,5,0,4
+PRODUCTVERSION 5,5,0,4
+FILEOS 0x40004L
+FILETYPE 0x2L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000004b0"
+        BEGIN
+            VALUE "CompanyName", "Skillbrains"
+            VALUE "FileDescription", "Uploader"
+            VALUE "FileVersion", "5.5.0.4"
+            VALUE "InternalName", "Uploader"
+            VALUE "LegalCopyright", "Copyright (C) 2009-2019"
+            VALUE "OriginalFilename", "Uploader.dll"
+            VALUE "ProductName", "Lightshot"
+            VALUE "ProductVersion", "5.5.0.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0000, 0x04B0
+    END
+END
+
+2 RT_MANIFEST "Uploader.manifest"

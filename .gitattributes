@@ -1,0 +1,23 @@
+* text=auto
+
+*.h text eol=lf
+*.hpp text eol=lf
+*.c text eol=lf
+*.cpp text eol=lf
+*.rc text eol=crlf
+*.def text eol=crlf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=utf-8
+
+*.manifest text eol=crlf
+*.url text eol=crlf
+
+*.ico binary
+*.bmp binary
+*.png binary
+*.jpg binary
+*.lib binary

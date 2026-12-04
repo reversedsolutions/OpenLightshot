@@ -1,0 +1,193 @@
+#include <winresrc.h>
+#include "resource.h"
+
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+
+116 PNG "images/116.png"
+117 PNG "images/117.png"
+118 PNG "images/118.png"
+119 PNG "images/119.png"
+120 PNG "images/120.png"
+121 PNG "images/121.png"
+122 PNG "images/122.png"
+123 PNG "images/123.png"
+124 PNG "images/124.png"
+125 PNG "images/125.png"
+126 PNG "images/126.png"
+127 PNG "images/127.png"
+128 PNG "images/128.png"
+129 PNG "images/129.png"
+130 PNG "images/130.png"
+131 PNG "images/131.png"
+132 PNG "images/132.png"
+133 PNG "images/133.png"
+134 PNG "images/134.png"
+135 PNG "images/135.png"
+136 PNG "images/136.png"
+138 PNG "images/138.png"
+139 PNG "images/139.png"
+141 PNG "images/141.png"
+142 PNG "images/142.png"
+144 PNG "images/144.png"
+145 PNG "images/145.png"
+146 PNG "images/146.png"
+147 PNG "images/147.png"
+148 PNG "images/148.png"
+153 PNG "images/153.png"
+154 PNG "images/154.png"
+155 PNG "images/155.png"
+156 PNG "images/156.png"
+157 PNG "images/157.png"
+158 PNG "images/158.png"
+159 PNG "images/159.png"
+160 PNG "images/160.png"
+161 PNG "images/161.png"
+162 PNG "images/162.png"
+163 PNG "images/163.png"
+164 PNG "images/164.png"
+165 PNG "images/165.png"
+166 PNG "images/166.png"
+167 PNG "images/167.png"
+168 PNG "images/168.png"
+169 PNG "images/169.png"
+170 PNG "images/170.png"
+171 PNG "images/171.png"
+172 PNG "images/172.png"
+173 PNG "images/173.png"
+174 PNG "images/174.png"
+175 PNG "images/175.png"
+176 PNG "images/176.png"
+177 PNG "images/177.png"
+178 PNG "images/178.png"
+179 PNG "images/179.png"
+180 PNG "images/180.png"
+181 PNG "images/181.png"
+182 PNG "images/182.png"
+183 PNG "images/183.png"
+184 PNG "images/184.png"
+185 PNG "images/185.png"
+186 PNG "images/186.png"
+187 PNG "images/187.png"
+188 PNG "images/188.png"
+189 PNG "images/189.png"
+190 PNG "images/190.png"
+191 PNG "images/191.png"
+192 PNG "images/192.png"
+193 PNG "images/193.png"
+194 PNG "images/194.png"
+195 PNG "images/195.png"
+196 PNG "images/196.png"
+197 PNG "images/197.png"
+198 PNG "images/198.png"
+199 PNG "images/199.png"
+200 PNG "images/200.png"
+201 PNG "images/201.png"
+202 PNG "images/202.png"
+203 PNG "images/203.png"
+204 PNG "images/204.png"
+205 PNG "images/205.png"
+206 PNG "images/206.png"
+207 PNG "images/207.png"
+208 PNG "images/208.png"
+209 PNG "images/209.png"
+210 PNG "images/210.png"
+211 PNG "images/211.png"
+212 PNG "images/212.png"
+213 PNG "images/213.png"
+214 PNG "images/214.png"
+215 PNG "images/215.png"
+216 PNG "images/216.png"
+217 PNG "images/217.png"
+218 PNG "images/218.png"
+219 PNG "images/219.png"
+220 PNG "images/220.png"
+221 PNG "images/221.png"
+222 PNG "images/222.png"
+223 PNG "images/223.png"
+224 PNG "images/224.png"
+225 PNG "images/225.png"
+226 PNG "images/226.png"
+227 PNG "images/227.png"
+228 PNG "images/228.png"
+229 PNG "images/229.png"
+230 PNG "images/230.png"
+231 PNG "images/231.png"
+232 PNG "images/232.png"
+
+IDD_MAIN_DIALOG DIALOGEX 0, 0, 316, 183
+STYLE DS_SHELLFONT | WS_POPUP | WS_SYSMENU
+EXSTYLE WS_EX_TOPMOST
+CAPTION ""
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+END
+
+IDD_SCREENSHOT_TOOLBAR DIALOGEX 0, 0, 407, 46
+STYLE DS_SHELLFONT | WS_POPUP
+CAPTION ""
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    CONTROL "Save",IDC_BUTTON_SAVE,"Button",BS_OWNERDRAW | WS_TABSTOP,7,7,33,27
+    CONTROL "Cancel",IDC_BUTTON_CANCEL,"Button",BS_OWNERDRAW | WS_TABSTOP,57,7,33,27
+    CONTROL "Upload",IDC_BUTTON_UPLOAD,"Button",BS_OWNERDRAW | WS_TABSTOP,105,7,42,25
+    CONTROL "Copy",IDC_BUTTON_COPY,"Button",BS_OWNERDRAW | WS_TABSTOP,159,7,37,27
+    CONTROL "Print",IDC_BUTTON_PRINT,"Button",BS_OWNERDRAW | WS_TABSTOP,257,7,34,27
+    CONTROL "Google",IDC_BUTTON_GOOGLE,"Button",BS_OWNERDRAW | WS_TABSTOP,305,7,34,32
+    CONTROL "Share",IDC_BUTTON_SHARE,"Button",BS_OWNERDRAW | WS_TABSTOP,355,7,35,32
+END
+
+IDD_EDIT_TOOLBAR DIALOGEX 0, 0, 433, 57
+STYLE DS_SHELLFONT | WS_POPUP
+CAPTION ""
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    CONTROL "Pen",IDC_BUTTON_PEN,"Button",BS_OWNERDRAW | WS_TABSTOP,7,7,40,22
+    CONTROL "Line",IDC_BUTTON_LINE,"Button",BS_OWNERDRAW | WS_TABSTOP,57,7,43,29
+    CONTROL "Arrow",IDC_BUTTON_ARROW,"Button",BS_OWNERDRAW | WS_TABSTOP,113,7,49,34
+    CONTROL "Rect",IDC_BUTTON_RECTANGLE,"Button",BS_OWNERDRAW | WS_TABSTOP,165,7,48,28
+    CONTROL "Marker",IDC_BUTTON_MARKER,"Button",BS_OWNERDRAW | WS_TABSTOP,225,7,37,28
+    CONTROL "Text",IDC_BUTTON_TEXT,"Button",BS_OWNERDRAW | WS_TABSTOP,272,7,51,26
+    CONTROL "Undo",IDC_BUTTON_UNDO,"Button",BS_OWNERDRAW | WS_TABSTOP,333,7,30,26
+    CONTROL "Color",IDC_BUTTON_COLOR,"Button",BS_OWNERDRAW | WS_TABSTOP,374,7,37,28
+END
+
+IDD_SHARE_TOOLBAR DIALOGEX 0, 0, 302, 70
+STYLE DS_SHELLFONT | WS_POPUP
+CAPTION ""
+FONT 8, "MS Shell Dlg", 400, 0, 1
+BEGIN
+    CONTROL "Facebook",IDC_BUTTON_FACEBOOK,"Button",BS_OWNERDRAW | WS_TABSTOP,7,7,60,46
+    CONTROL "Twitter",IDC_BUTTON_TWITTER,"Button",BS_OWNERDRAW | WS_TABSTOP,77,7,59,46
+    CONTROL "VK",IDC_BUTTON_VK,"Button",BS_OWNERDRAW | WS_TABSTOP,149,7,58,45
+    CONTROL "Pinterest",IDC_BUTTON_PINTEREST,"Button",BS_OWNERDRAW | WS_TABSTOP,230,7,65,44
+END
+
+LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
+
+1 VERSIONINFO
+FILEVERSION 5,5,0,4
+PRODUCTVERSION 5,5,0,4
+FILEOS 0x40004L
+FILETYPE 0x2L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000004b0"
+        BEGIN
+            VALUE "CompanyName", "Skillbrains"
+            VALUE "FileDescription", "LightshotDll"
+            VALUE "FileVersion", "5.5.0.4"
+            VALUE "InternalName", "LightshotDll"
+            VALUE "LegalCopyright", "Copyright (C) 2009-2019"
+            VALUE "OriginalFilename", "Lightshot.dll"
+            VALUE "ProductName", "Lightshot"
+            VALUE "ProductVersion", "5.5.0.4"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0000, 0x04B0
+    END
+END
+
+2 RT_MANIFEST "Lightshot.manifest"
