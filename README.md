@@ -72,4 +72,4 @@ Output binaries are placed in `build/distribution/`:
 
 Licensed under the [MIT License](LICENSE).
 
-This project is an independent open-source reimplementation created for interoperability, security research, and educational study under 17 U.S.C. § 107 (Fair Use), 17 U.S.C. § 1201(f) (Interoperability), and EU Directive 2009/24/EC. Not affiliated with or endorsed by Skillbrains. See [LEGAL.md](LEGAL.md) for full legal, trademark, and takedown-resolution terms (including 17 U.S.C. § 512(f)).
+This project is an independent open-source reimplementation created for interoperability, security research, and educational study under 17 U.S.C. § 107 (Fair Use), 17 U.S.C. § 1201(f) (Interoperability), and EU Directive 2009/24/EC. Not affiliated with or endorsed by Skillbrains.
