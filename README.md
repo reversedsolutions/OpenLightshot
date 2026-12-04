@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Reversed Solutions" width="350" />
+  <a href="https://discord.gg/gwpQGtyfKS">
+    <img src="assets/banner.png" alt="Reversed Solutions" width="350" />
+  </a>
 </p>
 
 <p align="center">
